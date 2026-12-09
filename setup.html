@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Setup App Lock</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; width: 270px; padding: 16px; margin: 0; background: #0f172a; color: #f8fafc; }
+    h3 { margin: 0 0 6px; font-size: 16px; }
+    p { margin: 0 0 12px; font-size: 12px; color: #94a3b8; }
+    input { width: 100%; padding: 9px 10px; margin-bottom: 10px; box-sizing: border-box; border-radius: 6px; border: 1px solid #334155; background: #020617; color: #f8fafc; }
+    button { width: 100%; padding: 9px; background: #22c55e; color: #052e16; font-weight: 600; border: none; cursor: pointer; border-radius: 6px; margin-bottom: 8px; }
+    button:hover { background: #16a34a; }
+    #lockBtn { background: #ef4444; color: #fff; }
+    #lockBtn:hover { background: #dc2626; }
+    #clearBtn { background: #334155; color: #e2e8f0; }
+    #status { margin-top: 6px; font-size: 12px; text-align: center; min-height: 16px; }
+  </style>
+</head>
+<body>
+  <h3>App Lock Settings</h3>
+  <p>PBKDF2-SHA256 browser PIN protection.</p>
+  <input type="password" id="newPin" placeholder="Enter PIN (4+ chars)" autocomplete="off" />
+  <button id="saveBtn">Set PIN</button>
+  <button id="lockBtn" style="display: none;">Lock Browser Now</button>
+  <button id="clearBtn" style="display: none;">Disable Lock</button>
+  <div id="status"></div>
+  <script src="crypto.js"></script>
+  <script src="setup.js"></script>
+</body>
+</html>
